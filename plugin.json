@@ -1,0 +1,28 @@
+{
+  "api": 1,
+  "id": "mardo.project-pert-cpm-evm",
+  "name": "Project Controls",
+  "description": "Trace critical paths, price schedule compression, forecast PERT deadlines and compare earned value with plan and actuals.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdx"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "project.report",
+      "title": "Project Controls — Inspect Block"
+    },
+    {
+      "id": "project.copy",
+      "title": "Project Controls — Copy SVG"
+    }
+  ]
+}
